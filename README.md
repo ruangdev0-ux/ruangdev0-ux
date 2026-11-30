@@ -1,13 +1,13 @@
 # Ruan Gomes
 
-Estudante de Análise e Desenvolvimento de Sistemas na **Unifran** (conclusão prevista em dez/2027), com foco em **Desenvolvimento de Software e back-end** e em formação para Engenharia de Software. Desenvolvo projetos pessoais com APIs REST, PostgreSQL, autenticação, regras de negócio, testes unitários e de integração e CI/CD.
+Estudante de Análise e Desenvolvimento de Sistemas na **Unifran** (conclusão prevista em dez/2027) e **desenvolvedor full stack em formação**. Meu objetivo é me tornar **AI Engineer**: estou estudando IA aplicada, com foco em LLMs, RAG, agentes e automação com IA. Desenvolvo projetos pessoais com APIs REST, PostgreSQL, autenticação, regras de negócio, testes unitários e de integração e CI/CD.
 
-Busco estágio ou vaga júnior em Desenvolvimento de Software / back-end, no modelo remoto, híbrido ou presencial (Passos - MG e região).
+Busco estágio ou vaga júnior em Desenvolvimento de Software (full stack), no modelo remoto, híbrido ou presencial (Passos - MG e região).
 
-**Back-end nos projetos:** C# · .NET 8 · ASP.NET Core · Entity Framework Core · TypeScript · Node.js · Express · PostgreSQL · APIs REST · JWT
+**Back-end:** C# · .NET 8 · ASP.NET Core · Entity Framework Core · TypeScript · Node.js · Express · PostgreSQL · APIs REST · JWT
 **Testes e CI/CD:** testes unitários e de integração · xUnit · Vitest · GitHub Actions · Swagger/OpenAPI
 **Front-end:** JavaScript · HTML · CSS · Vite
-**Em estudo:** Python
+**Em estudo:** Python · IA aplicada (LLMs, RAG, agentes)
 
 ## Projetos em destaque
 
