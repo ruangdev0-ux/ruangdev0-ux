@@ -4,9 +4,9 @@ Estudante de Análise e Desenvolvimento de Sistemas na **Unifran** (conclusão p
 
 Busco estágio ou vaga júnior em Desenvolvimento de Software (full stack), no modelo remoto, híbrido ou presencial (Passos - MG e região).
 
-**Back-end:** C# · .NET 8 · ASP.NET Core · Entity Framework Core · TypeScript · Node.js · Express · PostgreSQL · APIs REST · JWT
-**Testes e CI/CD:** testes unitários e de integração · xUnit · Vitest · GitHub Actions · Swagger/OpenAPI
-**Front-end:** JavaScript · HTML · CSS · Vite
+**Back-end:** C# · .NET 8 · ASP.NET Core · Entity Framework Core · TypeScript · Node.js · Express · PostgreSQL · APIs REST · JWT\
+**Testes e CI/CD:** testes unitários e de integração · xUnit · Vitest · GitHub Actions · Swagger/OpenAPI\
+**Front-end:** JavaScript · HTML · CSS · Vite\
 **Em estudo:** Python · IA aplicada (LLMs, RAG, agentes)
 
 ## Projetos em destaque
