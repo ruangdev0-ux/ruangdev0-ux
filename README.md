@@ -1,6 +1,8 @@
 # Ruan Gomes
 
-Estudante de Análise e Desenvolvimento de Sistemas na **Unifran** (conclusão prevista em dez/2027) e **desenvolvedor de software em formação**, com projetos de back-end, front-end e full stack. Meu objetivo é me tornar **AI Engineer**: estou estudando IA aplicada, com foco em LLMs, RAG, agentes e automação com IA. Desenvolvo projetos pessoais com APIs REST, PostgreSQL, autenticação, regras de negócio, testes unitários e de integração e CI/CD.
+**Desenvolvedor de Software em formação (ADS Unifran, 2º período), foco em back-end e full stack**
+
+Meu objetivo é me tornar **AI Engineer**: estou estudando IA aplicada, com foco em LLMs, RAG, agentes e automação com IA. Desenvolvo projetos pessoais com APIs REST, PostgreSQL, autenticação, regras de negócio, testes unitários e de integração e CI/CD.
 
 Busco estágio ou vaga júnior em Desenvolvimento de Software, no modelo remoto, híbrido ou presencial.
 
