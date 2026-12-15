@@ -1,15 +1,15 @@
 # Ruan Gomes
 
-**Desenvolvedor de Software em formação (ADS Unifran, 2º período), foco em back-end e full stack**
+**Em transição para tecnologia | Estudante de ADS, indo para o 3º semestre | C#/.NET, TypeScript/Node, PostgreSQL, APIs REST, testes automatizados e CI/CD**
 
-Meu objetivo é me tornar **AI Engineer**: estou estudando IA aplicada, com foco em LLMs, RAG, agentes e automação com IA. Desenvolvo projetos pessoais com APIs REST, PostgreSQL, autenticação, regras de negócio, testes unitários e de integração e CI/CD.
+Estou em transição para tecnologia, com ADS em andamento na Unifran, indo para o 3º semestre e sem data de conclusão. Desenvolvo projetos pessoais com APIs REST, PostgreSQL, autenticação, regras de negócio, testes unitários e de integração e CI/CD.
 
-Busco estágio ou vaga júnior em Desenvolvimento de Software, no modelo remoto, híbrido ou presencial.
+Busco estágio ou vaga júnior em desenvolvimento, suporte técnico ou QA: presencial/híbrido somente em Passos/MG e remoto para todo o Brasil.
 
-**Back-end:** C# · .NET 8 · ASP.NET Core · Entity Framework Core · TypeScript · Node.js · Express · PostgreSQL · APIs REST · JWT\
+**Foco:** C#/.NET · TypeScript/Node · PostgreSQL · APIs REST · testes automatizados · CI/CD\ **Back-end:** C# · .NET 8 · ASP.NET Core · Entity Framework Core · TypeScript · Node.js · Express · PostgreSQL · APIs REST · JWT\
 **Testes e CI/CD:** testes unitários e de integração · xUnit · Vitest · GitHub Actions · Swagger/OpenAPI\
-**Front-end:** JavaScript · HTML · CSS · Vite\
-**Em estudo:** Python · IA aplicada (LLMs, RAG, agentes)
+**Front-end:** JavaScript · HTML · CSS · Vite
+
 
 ## Projetos em destaque
 
@@ -23,15 +23,18 @@ API REST com usuários, equipes, projetos e tarefas: papéis e permissões, flux
 Stack: TypeScript, Node.js, Express, PostgreSQL, Drizzle ORM, JWT, Zod, Vitest e GitHub Actions. 70 testes (35 unitários e 35 de integração) validados no CI.
 [Documentação da API](https://ruangdev0-ux.github.io/teamtasks-api/) · [Repositório](https://github.com/ruangdev0-ux/teamtasks-api)
 
-### [SalesFlow](https://github.com/ruangdev0-ux/salesflow) · JavaScript
-CRUD de clientes e produtos e vendas com baixa automática de estoque, regras de negócio, validações, testes unitários e CI/CD no GitHub Actions.
-[Demonstração](https://ruangdev0-ux.github.io/salesflow/) · [Repositório](https://github.com/ruangdev0-ux/salesflow)
+### [Radar Vortyx](https://github.com/ruangdev0-ux/radar-vortyx) · HTML, CSS e JavaScript
+Demonstração pública do meu projeto próprio Vortyx: interface de prospecção de clientes com dados fictícios, sem consultar uma base real e sem clientes ou resultados inventados.
+[Demonstração](https://ruangdev0-ux.github.io/radar-vortyx/) · [Repositório](https://github.com/ruangdev0-ux/radar-vortyx)
 
-### [SkyCast](https://github.com/ruangdev0-ux/skycast) · JavaScript e API REST
-Previsão do tempo com a API REST Open-Meteo, fetch, async/await, geolocalização e tratamento de erros, com build no Vite e deploy pelo GitHub Actions.
-[Demonstração](https://ruangdev0-ux.github.io/skycast/) · [Repositório](https://github.com/ruangdev0-ux/skycast)
+### [Vortyx — 20 demonstrações](https://github.com/ruangdev0-ux/vortyx-site) · HTML, CSS, JavaScript e Three.js
+Meu projeto próprio, publicado em somosvortyx.com.br: site com 20 demonstrações interativas de dados fictícios, incluindo os protótipos SaaS Ordena e Prateleira. Responsivo e acessível, sem clientes ou resultados inventados.
+[Site e demonstrações](https://somosvortyx.com.br) · [Repositório](https://github.com/ruangdev0-ux/vortyx-site)
 
 ## Outros projetos
+
+- [SalesFlow](https://github.com/ruangdev0-ux/salesflow): sistema web de gestão comercial em JavaScript puro, com CRUD de clientes e produtos, vendas com baixa automática de estoque, regras de negócio, validações, testes unitários e CI/CD no GitHub Actions. [Demonstração](https://ruangdev0-ux.github.io/salesflow/) · [Repositório](https://github.com/ruangdev0-ux/salesflow)
+- [SkyCast](https://github.com/ruangdev0-ux/skycast): previsão do tempo com a API REST Open-Meteo, fetch, async/await, geolocalização e tratamento de erros. [Demonstração](https://ruangdev0-ux.github.io/skycast/) · [Repositório](https://github.com/ruangdev0-ux/skycast)
 
 - [Demo PDV](https://github.com/ruangdev0-ux/demo-pdv-lanchonete): demonstração fictícia de frente de caixa. [Demonstração](https://ruangdev0-ux.github.io/demo-pdv-lanchonete/)
 - Ordena + Prateleira: protótipos SaaS com dados fictícios. [Prateleira](https://somosvortyx.com.br/demonstracoes/saas/pedidos-estoque/) · [Ordena](https://somosvortyx.com.br/demonstracoes/saas/central-atendimento/)
@@ -39,9 +42,9 @@ Previsão do tempo com a API REST Open-Meteo, fetch, async/await, geolocalizaç�
 
 ## Experiência
 
-**Vortyx** — projeto próprio de tecnologia, em paralelo aos estudos: site [somosvortyx.com.br](https://somosvortyx.com.br) e demonstrações interativas com dados fictícios.
+**Vortyx** — meu projeto próprio de tecnologia, em paralelo aos estudos, sem clientes ou resultados inventados: site [somosvortyx.com.br](https://somosvortyx.com.br) com 20 demonstrações interativas de dados fictícios e o Radar Vortyx.
 
-Minha experiência em vendas e atendimento fortaleceu minha comunicação, entendimento de necessidades e visão de negócio.
+Minha experiência comercial de mais de 5 anos é um diferencial de atendimento, comunicação, entendimento de necessidades e sistemas de gestão, que levo para a tecnologia.
 
 ## Links
 
