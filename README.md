@@ -1,14 +1,14 @@
 # Ruan Gomes
 
-**Em transição para tecnologia | Estudante de ADS, indo para o 3º semestre | C#/.NET, TypeScript/Node, PostgreSQL, APIs REST, testes automatizados e CI/CD**
+**Desenvolvedor de Software em formação | Análise e Desenvolvimento de Sistemas — Unifran · indo para o 3º semestre, em andamento · conclusão prevista: fev/2028 | C#/.NET, TypeScript/Node, PostgreSQL, APIs REST, testes automatizados e CI/CD**
 
-Estou em transição para tecnologia, com ADS em andamento na Unifran, indo para o 3º semestre e sem data de conclusão. Desenvolvo projetos pessoais com APIs REST, PostgreSQL, autenticação, regras de negócio, testes unitários e de integração e CI/CD.
+Desenvolvedor de Software em formação. Análise e Desenvolvimento de Sistemas — Unifran · indo para o 3º semestre, em andamento · conclusão prevista: fev/2028. Desenvolvo projetos pessoais com APIs REST, PostgreSQL, autenticação, regras de negócio, testes unitários e de integração e CI/CD.
 
 Busco estágio ou vaga júnior em desenvolvimento, suporte técnico ou QA: presencial/híbrido somente em Passos/MG e remoto para todo o Brasil.
 
 **Foco:** C#/.NET · TypeScript/Node · PostgreSQL · APIs REST · testes automatizados · CI/CD\ **Back-end:** C# · .NET 8 · ASP.NET Core · Entity Framework Core · TypeScript · Node.js · Express · PostgreSQL · APIs REST · JWT\
 **Testes e CI/CD:** testes unitários e de integração · xUnit · Vitest · GitHub Actions · Swagger/OpenAPI\
-**Front-end:** JavaScript · HTML · CSS · Vite
+**Front-end:** JavaScript · HTML · CSS · Vite · Python (básico)
 
 
 ## Projetos em destaque
@@ -23,12 +23,12 @@ API REST com usuários, equipes, projetos e tarefas: papéis e permissões, flux
 Stack: TypeScript, Node.js, Express, PostgreSQL, Drizzle ORM, JWT, Zod, Vitest e GitHub Actions. 70 testes (35 unitários e 35 de integração) validados no CI.
 [Documentação da API](https://ruangdev0-ux.github.io/teamtasks-api/) · [Repositório](https://github.com/ruangdev0-ux/teamtasks-api)
 
-### [Radar Vortyx](https://github.com/ruangdev0-ux/radar-vortyx) · HTML, CSS e JavaScript
-Demonstração pública do meu projeto próprio Vortyx: interface de prospecção de clientes com dados fictícios, sem consultar uma base real e sem clientes ou resultados inventados.
+### [Radar Vortyx](https://github.com/ruangdev0-ux/radar-vortyx) · Python/FastAPI
+Projeto pessoal em Python/FastAPI, com SQLite, pytest e Playwright: interface de prospecção de clientes com dados fictícios, sem consultar uma base real e sem clientes ou resultados inventados.
 [Demonstração](https://ruangdev0-ux.github.io/radar-vortyx/) · [Repositório](https://github.com/ruangdev0-ux/radar-vortyx)
 
-### [Vortyx — 20 demonstrações](https://github.com/ruangdev0-ux/vortyx-site) · HTML, CSS, JavaScript e Three.js
-Meu projeto próprio, publicado em somosvortyx.com.br: site com 20 demonstrações interativas de dados fictícios, incluindo os protótipos SaaS Ordena e Prateleira. Responsivo e acessível, sem clientes ou resultados inventados.
+### [Vortyx — 24 demonstrações](https://github.com/ruangdev0-ux/vortyx-site) · HTML, CSS, JavaScript e Three.js
+Projeto pessoal, publicado em somosvortyx.com.br: site com 24 demonstrações interativas de dados fictícios, incluindo os protótipos SaaS Ordena e Prateleira. Responsivo e acessível, sem clientes ou resultados inventados.
 [Site e demonstrações](https://somosvortyx.com.br) · [Repositório](https://github.com/ruangdev0-ux/vortyx-site)
 
 ## Outros projetos
@@ -42,7 +42,7 @@ Meu projeto próprio, publicado em somosvortyx.com.br: site com 20 demonstraçõ
 
 ## Experiência
 
-**Vortyx** — meu projeto próprio de tecnologia, em paralelo aos estudos, sem clientes ou resultados inventados: site [somosvortyx.com.br](https://somosvortyx.com.br) com 20 demonstrações interativas de dados fictícios e o Radar Vortyx.
+**Vortyx** — Projeto pessoal de tecnologia, em paralelo aos estudos, sem clientes ou resultados inventados: site [somosvortyx.com.br](https://somosvortyx.com.br) com 24 demonstrações interativas de dados fictícios e o Radar Vortyx.
 
 Minha experiência comercial de mais de 5 anos é um diferencial de atendimento, comunicação, entendimento de necessidades e sistemas de gestão, que levo para a tecnologia.
 
