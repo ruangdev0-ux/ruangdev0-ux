@@ -1,13 +1,13 @@
 # Ruan Gomes
 
-**Desenvolvedor de Software em formação | Análise e Desenvolvimento de Sistemas — Unifran · indo para o 3º semestre, em andamento · conclusão prevista: fev/2028 | C#/.NET, TypeScript/Node, PostgreSQL, APIs REST, testes automatizados e CI/CD**
+**Desenvolvedor de Software em formação | Análise e Desenvolvimento de Sistemas — Unifran · indo para o 3º semestre, em andamento · conclusão prevista: fev/2028 | C#/.NET, TypeScript/Node, PostgreSQL, APIs REST, testes automatizados e CI**
 
-Desenvolvedor de Software em formação. Análise e Desenvolvimento de Sistemas — Unifran · indo para o 3º semestre, em andamento · conclusão prevista: fev/2028. Desenvolvo projetos pessoais com APIs REST, PostgreSQL, autenticação, regras de negócio, testes unitários e de integração e CI/CD.
+Desenvolvedor de Software em formação. Análise e Desenvolvimento de Sistemas — Unifran · indo para o 3º semestre, em andamento · conclusão prevista: fev/2028. Desenvolvo projetos pessoais com APIs REST, PostgreSQL, autenticação, regras de negócio, testes unitários e de integração e CI.
 
-Busco estágio ou vaga júnior em desenvolvimento, suporte técnico ou QA e freelance técnico. Serviços pagos para empresas são pela Vortyx.
+Busco estágio ou vaga júnior em desenvolvimento, suporte técnico ou QA e freelance técnico.
 
-**Foco:** C#/.NET · TypeScript/Node · PostgreSQL · APIs REST · testes automatizados · CI/CD\ **Back-end:** C# · .NET 8 · ASP.NET Core · Entity Framework Core · TypeScript · Node.js · Express · PostgreSQL · APIs REST · JWT\
-**Testes e CI/CD:** testes unitários e de integração · xUnit · Vitest · GitHub Actions · Swagger/OpenAPI\
+**Foco:** C#/.NET · TypeScript/Node · PostgreSQL · APIs REST · testes automatizados · CI ·  **Back-end:** C# · .NET 8 · ASP.NET Core · Entity Framework Core · TypeScript · Node.js · Express · PostgreSQL · APIs REST · JWT · 
+**Testes e CI:** testes unitários e de integração · xUnit · Vitest · GitHub Actions · Swagger/OpenAPI · 
 **Front-end:** JavaScript · HTML · CSS · Vite · Python (básico)
 
 
@@ -43,9 +43,9 @@ Stack: TypeScript, Node.js, Express, PostgreSQL, Drizzle ORM, JWT, Zod, Vitest e
 
 ## Experiência
 
-**Site institucional e demonstrações interativas — projeto próprio** — Desenvolvi site responsivo e 24 demonstrações de sistemas com dados fictícios declarados, como projeto próprio: site responsivo com 24 demonstrações interativas de dados fictícios declarados.
 
-Minha experiência comercial de mais de 5 anos é um diferencial de atendimento, comunicação, entendimento de necessidades e sistemas de gestão, que levo para a tecnologia.
+
+Minha experiência comercial em atendimento ao público, vendas, negociação e pós-venda, com uso de sistemas no dia a dia, é um diferencial de atendimento, comunicação, entendimento de necessidades e sistemas de gestão, que levo para a tecnologia.
 
 ## Links
 
