@@ -4,7 +4,7 @@
 
 Desenvolvedor de Software em formação. Análise e Desenvolvimento de Sistemas — Unifran · indo para o 3º semestre, em andamento · conclusão prevista: fev/2028. Desenvolvo projetos pessoais com APIs REST, PostgreSQL, autenticação, regras de negócio, testes unitários e de integração e CI/CD.
 
-Busco estágio ou vaga júnior em desenvolvimento, suporte técnico ou QA: presencial/híbrido somente em Passos/MG e remoto para todo o Brasil.
+Busco estágio ou vaga júnior em desenvolvimento, suporte técnico ou QA e freelance técnico. Serviços pagos para empresas são pela Vortyx. Presencial/híbrido somente em Passos/MG e remoto para todo o Brasil.
 
 **Foco:** C#/.NET · TypeScript/Node · PostgreSQL · APIs REST · testes automatizados · CI/CD\ **Back-end:** C# · .NET 8 · ASP.NET Core · Entity Framework Core · TypeScript · Node.js · Express · PostgreSQL · APIs REST · JWT\
 **Testes e CI/CD:** testes unitários e de integração · xUnit · Vitest · GitHub Actions · Swagger/OpenAPI\
@@ -27,14 +27,14 @@ Stack: TypeScript, Node.js, Express, PostgreSQL, Drizzle ORM, JWT, Zod, Vitest e
 
 **Aplicativo de Agenda · HTML, CSS e JavaScript** Demonstração interativa de agenda, com dados fictícios declarados.  [Demonstração](https://somosvortyx.com.br/demos/agenda/) 
 
-**Construtora · HTML, CSS e JavaScript** Demonstração interativa de construtora, com dados fictícios declarados.  [Demonstração](https://somosvortyx.com.br/demos/construtora/) 
+**SalesFlow · JavaScript** Sistema web de gestão comercial em JavaScript puro, com CRUD de clientes e produtos, vendas com baixa de estoque e testes. [Demonstração](https://ruangdev0-ux.github.io/salesflow/) · [Repositório](https://github.com/ruangdev0-ux/salesflow)
 
-**Clínica · HTML, CSS e JavaScript** Demonstração interativa de clínica, com dados fictícios declarados.  [Demonstração](https://somosvortyx.com.br/demos/clinica/) 
+**Site institucional e demonstrações interativas — projeto próprio** Desenvolvi site responsivo e 24 demonstrações de sistemas, com dados fictícios declarados, como projeto próprio. [Site](https://somosvortyx.com.br)
 
-**Outros projetos**- [Site institucional e demonstrações interativas — projeto pessoal](https://somosvortyx.com.br): Desenvolvi site responsivo e 24 demonstrações de sistemas para uma empresa de tecnologia, com dados fictícios declarados.
+**Outros projetos** - [Construtora](https://somosvortyx.com.br/demos/construtora/): demonstração interativa com dados fictícios declarados.
 - Radar Vortyx · Python/FastAPI, SQLite, pytest e Playwright: [Demonstração](https://ruangdev0-ux.github.io/radar-vortyx/) · [Repositório](https://github.com/ruangdev0-ux/radar-vortyx)
 
-- [SalesFlow](https://github.com/ruangdev0-ux/salesflow): sistema web de gestão comercial em JavaScript puro, com CRUD de clientes e produtos, vendas com baixa automática de estoque, regras de negócio, validações, testes unitários e CI/CD no GitHub Actions. [Demonstração](https://ruangdev0-ux.github.io/salesflow/) · [Repositório](https://github.com/ruangdev0-ux/salesflow)
+- [Clínica](https://somosvortyx.com.br/demos/clinica/): demonstração interativa com dados fictícios declarados.
 - [SkyCast](https://github.com/ruangdev0-ux/skycast): previsão do tempo com a API REST Open-Meteo, fetch, async/await, geolocalização e tratamento de erros. [Demonstração](https://ruangdev0-ux.github.io/skycast/) · [Repositório](https://github.com/ruangdev0-ux/skycast)
 
 - [Demo PDV](https://github.com/ruangdev0-ux/demo-pdv-lanchonete): demonstração fictícia de frente de caixa. [Demonstração](https://ruangdev0-ux.github.io/demo-pdv-lanchonete/)
@@ -43,7 +43,7 @@ Stack: TypeScript, Node.js, Express, PostgreSQL, Drizzle ORM, JWT, Zod, Vitest e
 
 ## Experiência
 
-**Site institucional e demonstrações interativas — projeto pessoal** — Desenvolvi site responsivo e 24 demonstrações de sistemas para uma empresa de tecnologia, com dados fictícios declarados: site [somosvortyx.com.br](https://somosvortyx.com.br) com 24 demonstrações interativas de dados fictícios e o Radar Vortyx.
+**Site institucional e demonstrações interativas — projeto próprio** — Desenvolvi site responsivo e 24 demonstrações de sistemas com dados fictícios declarados, como projeto próprio: site responsivo com 24 demonstrações interativas de dados fictícios declarados.
 
 Minha experiência comercial de mais de 5 anos é um diferencial de atendimento, comunicação, entendimento de necessidades e sistemas de gestão, que levo para a tecnologia.
 
