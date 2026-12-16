@@ -4,7 +4,7 @@
 
 Desenvolvedor de Software em formação. Análise e Desenvolvimento de Sistemas — Unifran · indo para o 3º semestre, em andamento · conclusão prevista: fev/2028. Desenvolvo projetos pessoais com APIs REST, PostgreSQL, autenticação, regras de negócio, testes unitários e de integração e CI/CD.
 
-Busco estágio ou vaga júnior em desenvolvimento, suporte técnico ou QA e freelance técnico. Serviços pagos para empresas são pela Vortyx. Presencial/híbrido somente em Passos/MG e remoto para todo o Brasil.
+Busco estágio ou vaga júnior em desenvolvimento, suporte técnico ou QA e freelance técnico. Serviços pagos para empresas são pela Vortyx.
 
 **Foco:** C#/.NET · TypeScript/Node · PostgreSQL · APIs REST · testes automatizados · CI/CD\ **Back-end:** C# · .NET 8 · ASP.NET Core · Entity Framework Core · TypeScript · Node.js · Express · PostgreSQL · APIs REST · JWT\
 **Testes e CI/CD:** testes unitários e de integração · xUnit · Vitest · GitHub Actions · Swagger/OpenAPI\
