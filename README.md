@@ -1,6 +1,6 @@
 # Ruan Gomes
 
-**Desenvolvedor de Software em formação | Análise e Desenvolvimento de Sistemas — Unifran · indo para o 3º semestre, em andamento · conclusão prevista: fev/2028 | C#/.NET, TypeScript/Node, PostgreSQL, APIs REST, testes automatizados e CI**
+**Desenvolvedor de Software | Análise e Desenvolvimento de Sistemas — Unifran · indo para o 3º semestre, em andamento · conclusão prevista: fev/2028 | C#/.NET, TypeScript/Node, PostgreSQL, APIs REST, testes automatizados e CI**
 
 Desenvolvedor de Software em formação. Análise e Desenvolvimento de Sistemas — Unifran · indo para o 3º semestre, em andamento · conclusão prevista: fev/2028. Desenvolvo projetos pessoais com APIs REST, PostgreSQL, autenticação, regras de negócio, testes unitários e de integração e CI.
 
