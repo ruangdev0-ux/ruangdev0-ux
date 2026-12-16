@@ -23,15 +23,16 @@ API REST com usuários, equipes, projetos e tarefas: papéis e permissões, flux
 Stack: TypeScript, Node.js, Express, PostgreSQL, Drizzle ORM, JWT, Zod, Vitest e GitHub Actions. 70 testes (35 unitários e 35 de integração) validados no CI.
 [Documentação da API](https://ruangdev0-ux.github.io/teamtasks-api/) · [Repositório](https://github.com/ruangdev0-ux/teamtasks-api)
 
-### [Radar Vortyx](https://github.com/ruangdev0-ux/radar-vortyx) · Python/FastAPI
-Projeto pessoal em Python/FastAPI, com SQLite, pytest e Playwright: interface de prospecção de clientes com dados fictícios, sem consultar uma base real e sem clientes ou resultados inventados.
-[Demonstração](https://ruangdev0-ux.github.io/radar-vortyx/) · [Repositório](https://github.com/ruangdev0-ux/radar-vortyx)
+**Dashboard de Interessados · HTML, CSS e JavaScript** Demonstração interativa de painel de interessados, com dados fictícios declarados.  [Demonstração](https://somosvortyx.com.br/demos/painel-interessados/) 
 
-### [Vortyx — 24 demonstrações](https://github.com/ruangdev0-ux/vortyx-site) · HTML, CSS, JavaScript e Three.js
-Projeto pessoal, publicado em somosvortyx.com.br: site com 24 demonstrações interativas de dados fictícios, incluindo os protótipos SaaS Ordena e Prateleira. Responsivo e acessível, sem clientes ou resultados inventados.
-[Site e demonstrações](https://somosvortyx.com.br) · [Repositório](https://github.com/ruangdev0-ux/vortyx-site)
+**Aplicativo de Agenda · HTML, CSS e JavaScript** Demonstração interativa de agenda, com dados fictícios declarados.  [Demonstração](https://somosvortyx.com.br/demos/agenda/) 
 
-## Outros projetos
+**Construtora · HTML, CSS e JavaScript** Demonstração interativa de construtora, com dados fictícios declarados.  [Demonstração](https://somosvortyx.com.br/demos/construtora/) 
+
+**Clínica · HTML, CSS e JavaScript** Demonstração interativa de clínica, com dados fictícios declarados.  [Demonstração](https://somosvortyx.com.br/demos/clinica/) 
+
+**Outros projetos**- [Site institucional e demonstrações interativas — projeto pessoal](https://somosvortyx.com.br): Desenvolvi site responsivo e 24 demonstrações de sistemas para uma empresa de tecnologia, com dados fictícios declarados.
+- Radar Vortyx · Python/FastAPI, SQLite, pytest e Playwright: [Demonstração](https://ruangdev0-ux.github.io/radar-vortyx/) · [Repositório](https://github.com/ruangdev0-ux/radar-vortyx)
 
 - [SalesFlow](https://github.com/ruangdev0-ux/salesflow): sistema web de gestão comercial em JavaScript puro, com CRUD de clientes e produtos, vendas com baixa automática de estoque, regras de negócio, validações, testes unitários e CI/CD no GitHub Actions. [Demonstração](https://ruangdev0-ux.github.io/salesflow/) · [Repositório](https://github.com/ruangdev0-ux/salesflow)
 - [SkyCast](https://github.com/ruangdev0-ux/skycast): previsão do tempo com a API REST Open-Meteo, fetch, async/await, geolocalização e tratamento de erros. [Demonstração](https://ruangdev0-ux.github.io/skycast/) · [Repositório](https://github.com/ruangdev0-ux/skycast)
@@ -42,7 +43,7 @@ Projeto pessoal, publicado em somosvortyx.com.br: site com 24 demonstrações in
 
 ## Experiência
 
-**Vortyx** — Projeto pessoal de tecnologia, em paralelo aos estudos, sem clientes ou resultados inventados: site [somosvortyx.com.br](https://somosvortyx.com.br) com 24 demonstrações interativas de dados fictícios e o Radar Vortyx.
+**Site institucional e demonstrações interativas — projeto pessoal** — Desenvolvi site responsivo e 24 demonstrações de sistemas para uma empresa de tecnologia, com dados fictícios declarados: site [somosvortyx.com.br](https://somosvortyx.com.br) com 24 demonstrações interativas de dados fictícios e o Radar Vortyx.
 
 Minha experiência comercial de mais de 5 anos é um diferencial de atendimento, comunicação, entendimento de necessidades e sistemas de gestão, que levo para a tecnologia.
 
